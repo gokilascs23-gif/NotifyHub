@@ -13,8 +13,8 @@ const Login = () => {
         setError('');
 
         const credentials = {
-            admin: { email: 'admin@gmail.com', password: 'admin123' },
-            student: { email: 'student@gmail.com', password: 'student123' }
+            admin: { email: 'gokilas.cs23@bitsathy.ac.in', password: 'admin123' },
+            student: { email: 'gokilas.cs23@bitsathy.ac.in', password: 'student123' }
         };
 
         const targetAuth = credentials[role];
